@@ -1,1 +1,10 @@
-__pycache__
+# The virtualenv is machine-specific; recreate it with:
+#   python3 -m venv .venv && .venv/bin/pip install rumps
+.venv/
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
