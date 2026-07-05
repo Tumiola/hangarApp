@@ -1,4 +1,5 @@
-"""Spike for Hangar's riskiest assumption (spec rule 2).
+"""
+Spike for Hangar's riskiest assumption (spec rule 2).
 
 Menu bar apps inherit a minimal environment, not your shell environment.
 The plan is to run every update command through `zsh -lc` so PATH, brew,
